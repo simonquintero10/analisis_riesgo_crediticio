@@ -2,8 +2,9 @@
 #  Análisis de Riesgo Crediticio en Portafolio de Préstamos
 
 
+<img width="898" height="498" alt="riesgo_crediticio" src="https://github.com/user-attachments/assets/a80fdea0-97ce-47f9-aba3-f347e5d97649" />
 
-<img width="901" height="496" alt="dashboard_riesgo_crediticio" src="https://github.com/user-attachments/assets/1cc172e0-b32f-4096-88d2-25f07a9f41d5" />
+
 
 ##  Descripción del proyecto
 
